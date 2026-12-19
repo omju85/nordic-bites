@@ -1,19 +1,17 @@
 import { Outlet } from "react-router";
+import { Header } from "./Header";
+import { Footer } from "./Footer";
 
 export function Layout() {
   return (
     <>
-      <header>
-        <p>Nordic Bites</p>
-      </header>
+      <Header />
 
       <main>
         <Outlet />
       </main>
 
-      <footer>
-        <p>some placeholder text</p>
-      </footer>
+      <Footer />
     </>
   );
 }
